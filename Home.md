@@ -1,6 +1,6 @@
-Welcome to the whelp wiki!
+Welcome to the welp wiki!
 
-# Whelp Design Documents
+# Welp Design Documents
 
-* [MVP List](https://github.com/dtlai/whelp/wiki/MVP-list)
-* [Schema](https://github.com/dtlai/whelp/wiki/Schema)
+* [MVP List](https://github.com/dtlai/welp/wiki/MVP-list)
+* [Schema](https://github.com/dtlai/welp/wiki/Schema)
