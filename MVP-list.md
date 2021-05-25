@@ -20,4 +20,11 @@ _Delp_ is a Yelp clone that connects users with great local businesses. Interact
 * Logged in users can edit their own review if they're logged in
 * The business page will display the average rating of all the reviews they were given
 
+## 5. Map (05/09/2021, 2 days)
+* Will show the location of the business on the map
+* Mainly for businesses in the DTLA area
 
+## 6. Search (05/11/2021, 2 days)
+* Users can search for businesses by name or by category grouping
+
+## 7. Production README (05/13/2021, 2 days)
