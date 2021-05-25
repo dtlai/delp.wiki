@@ -14,27 +14,29 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## `reviews`
-
-| **column name** | **data type** | **details**                        |  
-|-------------|-----------|--------------------------------|
-| `id`          | integer   | not null, primary key          |   
-| `body`        | string    | not null                       |   
-| `author_id`   | integer   | not null, indexed, foreign key |  
-| `created_at`  | datetime  | not null                       |   
-| `updated_at`  | datetime  | not null                       |  
-* `author_id` references `users`
-* index on `author_id`
-
 ## `business`
 
 | **column name** | **data type** | **details**                        |  
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          | 
-| `user_id`     | integer   | not null, indexed, foreign key |  
-| `business_id` | integer   | not null, indexed, foreign key |  
+| `owner_id`     | integer   | not null, indexed, foreign key |   
 | `created_at`  | datetime  | not null                       |    
 | `updated_at`  | datetime  | not null                       |  
-* `user_id` references `users`
+* `owner_id` references `users`
+* index on `owner_id`
+
+## `reviews`
+
+| **column name** | **data type** | **details**                        |  
+|-------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |   
+| `title`       | string    | not null          |   
+| `body`        | string    | not null                       |   
+| `author_id`   | integer   | not null, indexed, foreign key | 
+| `business_id` | integer   | not null, indexed, foreign key |    
+| `created_at`  | datetime  | not null                       |   
+| `updated_at`  | datetime  | not null                       |  
+* `author_id` references `users`
+* index on `author_id`
 * `business_id` references `business`
-* index on `[:business_id, :user_id], unique: true`
+* index on `business_id`
