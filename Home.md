@@ -1,6 +1,6 @@
-Welcome to the welp wiki!
+Welcome to the Delp wiki!
 
-# Welp Design Documents
+# Delp Design Documents
 
-* [MVP List](https://github.com/dtlai/welp/wiki/MVP-list)
-* [Schema](https://github.com/dtlai/welp/wiki/Schema)
+* [MVP List](https://github.com/dtlai/delp/wiki/MVP-list)
+* [Schema](https://github.com/dtlai/delp/wiki/Schema)
