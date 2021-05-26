@@ -1,6 +1,6 @@
 {
-    entities: {
-        users: {
+    >entities: {
+        >>users: {
             1: {
                 id: 1,
                 firstname: "Jim",
@@ -28,7 +28,7 @@
             32: {
                 id: 32,
                 name: "Taco de Mexico",
-                address: "14555 Beverly Blvd",> 
+                address: "14555 Beverly Blvd",
                 city: "Santa Monica",
                 state: "CA",
                 phoneNumber: "5686783456",
@@ -65,3 +65,4 @@
       session: { currentUser: 10 }
     }
 }
+***
