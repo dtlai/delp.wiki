@@ -14,7 +14,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## `business`
+## `businesses`
 
 | **column name** | **data type** | **details**                        |  
 |-------------|-----------|--------------------------------|
