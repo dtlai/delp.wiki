@@ -19,6 +19,6 @@
 ## `reviews`
 * `GET /api/reviews` - returns reviews for specified business
 * `GET /api/reviews/:id` - returns specified review
-* `POST /api/reviews` - creates a new review
-* `PATCH /api/reviews/:id` - updates/edits a specified review only if user created it
-* `DELETE /api/reviews/:id` - deletes a specified review only if user created it
+* `POST /api/reviews` - creates a review
+* `PATCH /api/reviews/:id` - updates/edits a specified review 
+* `DELETE /api/reviews/:id` - removes a specified review 
