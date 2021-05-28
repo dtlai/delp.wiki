@@ -6,9 +6,11 @@
   * `SessionForm`
 * `/signup`
   * `SessionForm`
+* `/index`
+  * `BusinessesIndex`
+    * `BusinessesIndexItem`
 * `/businesses/:id`
   * `BusinessComponent`
-    * `Location`
     * `ReviewsIndex`
       * `ReviewsIndexItem`
 * `/reviews/new`
