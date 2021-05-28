@@ -1,8 +1,19 @@
 # Frontend Routes
 
 * `/`
- * `Homepage`
+  * `Homepage`
 * `/login`
-* * `SessionForm`
+  * `SessionForm`
 * `/signup`
-* * `SessionForm`
+  * `SessionForm`
+* `/businesses/:id`
+  * `BusinessComponent`
+    * `Location`
+    * `ReviewsIndex`
+      * `ReviewsIndexItem`
+* `/reviews/new`
+  * `ReviewFormNew`
+* `/reviews/:reviewId`
+  * `ReviewFormShow`
+* `/reviews/:reviewId/edit`
+  * `ReviewFormEdit`
