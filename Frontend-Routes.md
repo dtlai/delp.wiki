@@ -3,6 +3,6 @@
 * `/`
 * * `Homepage`
 * `/login`
-** `SessionForm`
+* * `SessionForm`
 * `/signup`
-** `SessionForm`
+* * `SessionForm`
