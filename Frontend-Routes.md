@@ -5,4 +5,4 @@
 * `/login`
 * * `SessionForm`
 * `/signup`
-*>  * `SessionForm`
+* * `SessionForm`
