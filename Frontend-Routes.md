@@ -13,9 +13,9 @@
   * `BusinessComponent`
     * `ReviewsIndex`
       * `ReviewsIndexItem`
-* `/reviews/new`
+* `/businesses/:id/reviews/new`
   * `ReviewFormNew`
-* `/reviews/:reviewId`
+* `/businesses/:id/reviews/:reviewId`
   * `ReviewFormShow`
-* `/reviews/:reviewId/edit`
+* `/businesses/:id/reviews/:reviewId/edit`
   * `ReviewFormEdit`
