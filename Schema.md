@@ -21,6 +21,8 @@
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          | 
 | `owner_id`     | integer   | not null, indexed, foreign key |   
+| `owner_id`     | integer   | not null, indexed, foreign key |
+| `owner_id`     | integer   | not null, indexed, foreign key |      
 | `created_at`  | datetime  | not null                       |    
 | `updated_at`  | datetime  | not null                       |  
 * `owner_id` references `users`
