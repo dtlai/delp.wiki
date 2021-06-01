@@ -2,13 +2,15 @@
 
 * `/`
   * `Homepage`
+  * `Search`
+  * `BusinessesIndex`
+    * `BusinessesIndexItem`
 * `/login`
   * `SessionForm`
 * `/signup`
   * `SessionForm`
 * `/index`
-  * `BusinessesIndex`
-    * `BusinessesIndexItem`
+
 * `/businesses/:id`
   * `BusinessComponent`
     * `ReviewsIndex`
