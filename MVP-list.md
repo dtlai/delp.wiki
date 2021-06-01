@@ -1,6 +1,6 @@
 # MVP List
 
-_Delp_ is a Yelp clone that connects users with great local businesses. Interactions are made through posting reviews and rating businesses. Whelp also serves as a discovery tool for different businesses near a given location.
+_Delp_ is a Yelp clone that connects users with great local businesses. Interactions are made through posting reviews and rating businesses. Delp also serves as a discovery tool for different businesses near a given location.
 
 ## 1. Hosting on Heroku (05/01/2021, 1 day)
 
