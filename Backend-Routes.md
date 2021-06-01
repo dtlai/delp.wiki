@@ -3,8 +3,6 @@
 
 # API Endpoints
 ## `users`
-* `GET /api/users` - returns user information for writers of reviews on business page
-* `GET /api/users/:id` - returns user information for specified user
 * `POST /api/users` - sign up
 
 ## `session`
@@ -17,8 +15,6 @@
 * `GET /api/businesses/:id` - returns profile page for specified business
 
 ## `reviews`
-* `GET /api/reviews` - returns reviews for specified business
-* `GET /api/reviews/:id` - returns specified review
 * `POST /api/reviews` - creates a review
 * `PATCH /api/reviews/:id` - updates/edits a specified review 
 * `DELETE /api/reviews/:id` - removes a specified review 
